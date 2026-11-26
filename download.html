@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Download – eFootball™ 2027 | KONAMI</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,700;0,800;0,900;1,800&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body style="background:#0a0a0f">
+
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-ef">eFootball</span><span class="logo-year">™ 2027</span>
+      <span class="logo-konami">by KONAMI</span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle"/>
+    <label for="nav-toggle" class="hamburger"><i class="fas fa-bars"></i></label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="teams.html">Teams</a></li>
+      <li><a href="modes.html">Game Modes</a></li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="download.html" class="active">Download</a></li>
+    </ul>
+    <a href="download.html" class="btn-nav-cta">Play Free</a>
+  </div>
+</nav>
+
+<!-- DOWNLOAD HERO -->
+<section class="dl-hero">
+  <div class="dl-hero-bg">
+    <img src="https://images.unsplash.com/photo-1522778526097-ce0a22ceb253?w=1600&q=90" alt="Stadium"/>
+    <div class="dl-hero-overlay"></div>
+  </div>
+  <div class="dl-hero-content">
+    <div class="free-badge"><i class="fas fa-infinity"></i> 100% FREE TO PLAY</div>
+    <h1 class="dl-title">Download <span class="accent">eFootball™ 2027</span></h1>
+    <p>Available now on all major platforms. Download for free and start playing today.</p>
+    <div class="dl-platforms-row">
+      <a href="#ps5" onclick="startDownload(event,'PS5')" class="dl-plat-btn">
+        <i class="fab fa-playstation"></i>
+        <div><strong>PlayStation 5</strong><span>Download from PS Store</span></div>
+      </a>
+      <a href="#ps4" onclick="startDownload(event,'PS4')" class="dl-plat-btn">
+        <i class="fab fa-playstation"></i>
+        <div><strong>PlayStation 4</strong><span>Download from PS Store</span></div>
+      </a>
+      <a href="#xbox" onclick="startDownload(event,'Xbox')" class="dl-plat-btn featured-dl">
+        <div class="dl-best-label">BEST VERSION</div>
+        <i class="fab fa-xbox"></i>
+        <div><strong>Xbox Series X|S</strong><span>Download from MS Store</span></div>
+      </a>
+      <a href="#pc" onclick="startDownload(event,'PC / Steam')" class="dl-plat-btn">
+        <i class="fab fa-steam"></i>
+        <div><strong>PC / Steam</strong><span>Download on Steam</span></div>
+      </a>
+      <a href="#ios" onclick="startDownload(event,'iOS')" class="dl-plat-btn">
+        <i class="fab fa-apple"></i>
+        <div><strong>iOS</strong><span>Download on App Store</span></div>
+      </a>
+      <a href="#android" onclick="startDownload(event,'Android')" class="dl-plat-btn">
+        <i class="fab fa-android"></i>
+        <div><strong>Android</strong><span>Download on Play Store</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SYSTEM REQUIREMENTS -->
+<section class="section" style="background:#0d0d1a">
+  <div class="container">
+    <div class="section-label light">SYSTEM REQUIREMENTS</div>
+    <h2 class="section-title" style="color:#fff">PC <span class="accent">Requirements</span></h2>
+    <div class="sysreq-grid">
+      <div class="sysreq-card">
+        <div class="sysreq-header"><i class="fas fa-desktop"></i> Minimum</div>
+        <div class="sysreq-row"><span>OS</span><strong>Windows 10 64-bit</strong></div>
+        <div class="sysreq-row"><span>CPU</span><strong>Intel Core i5-6600 / AMD Ryzen 5 1600</strong></div>
+        <div class="sysreq-row"><span>RAM</span><strong>8 GB</strong></div>
+        <div class="sysreq-row"><span>GPU</span><strong>NVIDIA GTX 1060 / AMD RX 580</strong></div>
+        <div class="sysreq-row"><span>Storage</span><strong>50 GB SSD</strong></div>
+        <div class="sysreq-row"><span>DirectX</span><strong>DirectX 12</strong></div>
+        <div class="sysreq-row"><span>Network</span><strong>5 Mbps broadband</strong></div>
+        <div class="sysreq-fps">Target: 1080p / 60 FPS</div>
+      </div>
+      <div class="sysreq-card recommended">
+        <div class="sysreq-header recommended-h"><i class="fas fa-bolt"></i> Recommended</div>
+        <div class="sysreq-row"><span>OS</span><strong>Windows 11 64-bit</strong></div>
+        <div class="sysreq-row"><span>CPU</span><strong>Intel Core i7-10700 / AMD Ryzen 7 5800X</strong></div>
+        <div class="sysreq-row"><span>RAM</span><strong>16 GB</strong></div>
+        <div class="sysreq-row"><span>GPU</span><strong>NVIDIA RTX 3070 / AMD RX 6700 XT</strong></div>
+        <div class="sysreq-row"><span>Storage</span><strong>50 GB NVMe SSD</strong></div>
+        <div class="sysreq-row"><span>DirectX</span><strong>DirectX 12 Ultimate</strong></div>
+        <div class="sysreq-row"><span>Network</span><strong>25 Mbps broadband</strong></div>
+        <div class="sysreq-fps recommended-fps">Target: 4K / 120 FPS · Ray Tracing</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PASS OPTIONS -->
+<section class="section" style="background:#0a0a0f">
+  <div class="container">
+    <div class="section-label light">SEASON PASS</div>
+    <h2 class="section-title" style="color:#fff">Choose Your <span class="accent">Edition</span></h2>
+    <div class="editions-grid">
+
+      <div class="edition-card">
+        <div class="ed-header">
+          <span class="ed-name">FREE</span>
+          <span class="ed-price">$0</span>
+          <span class="ed-sub">Forever Free</span>
+        </div>
+        <ul class="ed-list">
+          <li><i class="fas fa-check"></i> All Game Modes</li>
+          <li><i class="fas fa-check"></i> 500+ Licensed Clubs</li>
+          <li><i class="fas fa-check"></i> Online Divisions</li>
+          <li><i class="fas fa-check"></i> Dream Team Base Cards</li>
+          <li><i class="fas fa-check"></i> Local & Exhibition Modes</li>
+          <li class="ed-no"><i class="fas fa-times"></i> Premium Icon Players</li>
+          <li class="ed-no"><i class="fas fa-times"></i> Double XP Events</li>
+          <li class="ed-no"><i class="fas fa-times"></i> Exclusive Kits</li>
+        </ul>
+        <button class="btn btn-outline-fire btn-block" onclick="selectEdition('Free')">Download Free</button>
+      </div>
+
+      <div class="edition-card featured-edition">
+        <div class="ed-popular">MOST POPULAR</div>
+        <div class="ed-header">
+          <span class="ed-name">PREMIUM PASS</span>
+          <span class="ed-price">$9.99<span>/month</span></span>
+          <span class="ed-sub">or $79.99 / Year</span>
+        </div>
+        <ul class="ed-list">
+          <li><i class="fas fa-check"></i> Everything in Free</li>
+          <li><i class="fas fa-check"></i> Premium Icon Players</li>
+          <li><i class="fas fa-check"></i> Double XP on all events</li>
+          <li><i class="fas fa-check"></i> 3 Exclusive Kit Designs</li>
+          <li><i class="fas fa-check"></i> Early Season Access (+7 days)</li>
+          <li><i class="fas fa-check"></i> Ad-Free Experience</li>
+          <li><i class="fas fa-check"></i> 500 eFC Coins / Month</li>
+          <li><i class="fas fa-check"></i> Exclusive Stadium Themes</li>
+        </ul>
+        <button class="btn btn-fire btn-block" onclick="selectEdition('Premium Pass')">Get Premium Pass</button>
+      </div>
+
+      <div class="edition-card">
+        <div class="ed-header">
+          <span class="ed-name">LEGEND EDITION</span>
+          <span class="ed-price">$49.99<span>/season</span></span>
+          <span class="ed-sub">One-time Season Payment</span>
+        </div>
+        <ul class="ed-list">
+          <li><i class="fas fa-check"></i> Everything in Premium Pass</li>
+          <li><i class="fas fa-check"></i> 5 Guaranteed Icon Packs</li>
+          <li><i class="fas fa-check"></i> Exclusive Legend Kits (3)</li>
+          <li><i class="fas fa-check"></i> VIP Lounge Access</li>
+          <li><i class="fas fa-check"></i> 2,000 eFC Coins</li>
+          <li><i class="fas fa-check"></i> Exclusive Legend Trophy</li>
+          <li><i class="fas fa-check"></i> Priority Support Queue</li>
+          <li><i class="fas fa-check"></i> Season 1 Collectible Card</li>
+        </ul>
+        <button class="btn btn-outline-fire btn-block" onclick="selectEdition('Legend Edition')">Get Legend Edition</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DOWNLOAD PROGRESS MODAL -->
+<div class="dl-modal" id="dlModal">
+  <div class="dl-modal-box">
+    <div class="dl-modal-logo">eFootball™ 2027</div>
+    <h3>Preparing Download for <span id="dlPlatformName" class="accent"></span></h3>
+    <div class="dl-progress-wrap">
+      <div class="dl-progress-bar" id="dlBar"></div>
+    </div>
+    <p id="dlStatus">Connecting to KONAMI servers…</p>
+    <button onclick="closeDlModal()" class="btn btn-outline-fire" style="margin-top:20px" id="dlCloseBtn" disabled>Close</button>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="foot-logo">eFootball<span>™ 2027</span></div>
+        <p>The world's most downloaded football game. Developed and published by KONAMI Digital Entertainment.</p>
+        <div class="social-row">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-discord"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Game</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="modes.html">Game Modes</a></li>
+          <li><a href="teams.html">Teams & Leagues</a></li>
+          <li><a href="download.html">Download</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">EULA</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; 2027 KONAMI Digital Entertainment Co., Ltd. All Rights Reserved. eFootball™ is a registered trademark of KONAMI.</p>
+      <div class="footer-ratings">
+        <span class="rating-badge">PEGI 3</span>
+        <span class="rating-badge">ESRB E</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast"></div>
+<script src="main.js"></script>
+</body>
+</html>

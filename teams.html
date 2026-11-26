@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Teams & Leagues – eFootball™ 2027 | KONAMI</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,700;0,800;0,900;1,800&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-ef">eFootball</span><span class="logo-year">™ 2027</span>
+      <span class="logo-konami">by KONAMI</span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle"/>
+    <label for="nav-toggle" class="hamburger"><i class="fas fa-bars"></i></label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="teams.html" class="active">Teams</a></li>
+      <li><a href="modes.html">Game Modes</a></li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="download.html">Download</a></li>
+    </ul>
+    <a href="download.html" class="btn-nav-cta">Play Free</a>
+  </div>
+</nav>
+
+<div class="page-banner" style="background-image:url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1600&q=80')">
+  <div class="pb-overlay"></div>
+  <div class="pb-content">
+    <div class="section-label light">500+ CLUBS</div>
+    <h1>Teams & <span class="accent">Leagues</span></h1>
+    <p>500+ officially licensed clubs across 49 leagues and 6 confederations.</p>
+  </div>
+</div>
+
+<!-- SEARCH & FILTER -->
+<section class="section" style="padding:40px 0 20px">
+  <div class="container">
+    <div class="teams-filter-bar">
+      <div class="tf-search">
+        <i class="fas fa-search"></i>
+        <input type="text" id="teamSearch" placeholder="Search club or league…" oninput="filterTeams()"/>
+      </div>
+      <div class="tf-tabs" id="leagueTabs">
+        <button class="tf-tab active" onclick="setLeague('all',this)">All</button>
+        <button class="tf-tab" onclick="setLeague('europe',this)">Europe</button>
+        <button class="tf-tab" onclick="setLeague('england',this)">England</button>
+        <button class="tf-tab" onclick="setLeague('spain',this)">Spain</button>
+        <button class="tf-tab" onclick="setLeague('italy',this)">Italy</button>
+        <button class="tf-tab" onclick="setLeague('germany',this)">Germany</button>
+        <button class="tf-tab" onclick="setLeague('africa',this)">Africa</button>
+        <button class="tf-tab" onclick="setLeague('americas',this)">Americas</button>
+        <button class="tf-tab" onclick="setLeague('asia',this)">Asia</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEAGUES -->
+<section class="section" style="padding-top:0">
+  <div class="container" id="teamsContainer">
+
+    <!-- PREMIER LEAGUE -->
+    <div class="league-block" data-region="england europe">
+      <div class="league-header">
+        <div class="lh-left">
+          <div class="league-badge" style="background:#3d195b"><i class="fas fa-futbol"></i></div>
+          <div><h3>Premier League</h3><span>England · 20 Clubs</span></div>
+        </div>
+        <span class="official-badge">OFFICIAL LICENSE</span>
+      </div>
+      <div class="clubs-grid">
+        <div class="club-card" data-name="manchester city"><div class="cc-color" style="background:#6CABDD"></div><div class="cc-info"><strong>Manchester City</strong><span>England</span></div></div>
+        <div class="club-card" data-name="arsenal"><div class="cc-color" style="background:#EF0107"></div><div class="cc-info"><strong>Arsenal</strong><span>England</span></div></div>
+        <div class="club-card" data-name="liverpool"><div class="cc-color" style="background:#C8102E"></div><div class="cc-info"><strong>Liverpool</strong><span>England</span></div></div>
+        <div class="club-card" data-name="chelsea"><div class="cc-color" style="background:#034694"></div><div class="cc-info"><strong>Chelsea</strong><span>England</span></div></div>
+        <div class="club-card" data-name="manchester united"><div class="cc-color" style="background:#DA291C"></div><div class="cc-info"><strong>Man United</strong><span>England</span></div></div>
+        <div class="club-card" data-name="tottenham"><div class="cc-color" style="background:#132257"></div><div class="cc-info"><strong>Tottenham</strong><span>England</span></div></div>
+        <div class="club-card" data-name="newcastle"><div class="cc-color" style="background:#241F20"></div><div class="cc-info"><strong>Newcastle Utd</strong><span>England</span></div></div>
+        <div class="club-card" data-name="aston villa"><div class="cc-color" style="background:#95BFE5"></div><div class="cc-info"><strong>Aston Villa</strong><span>England</span></div></div>
+      </div>
+    </div>
+
+    <!-- LA LIGA -->
+    <div class="league-block" data-region="spain europe">
+      <div class="league-header">
+        <div class="lh-left">
+          <div class="league-badge" style="background:#FF4B44"><i class="fas fa-futbol"></i></div>
+          <div><h3>LaLiga EA Sports</h3><span>Spain · 20 Clubs</span></div>
+        </div>
+        <span class="official-badge">OFFICIAL LICENSE</span>
+      </div>
+      <div class="clubs-grid">
+        <div class="club-card" data-name="real madrid"><div class="cc-color" style="background:#FEBE10"></div><div class="cc-info"><strong>Real Madrid</strong><span>Spain</span></div></div>
+        <div class="club-card" data-name="fc barcelona"><div class="cc-color" style="background:#A50044"></div><div class="cc-info"><strong>FC Barcelona</strong><span>Spain</span></div></div>
+        <div class="club-card" data-name="atletico madrid"><div class="cc-color" style="background:#CE3524"></div><div class="cc-info"><strong>Atletico Madrid</strong><span>Spain</span></div></div>
+        <div class="club-card" data-name="sevilla"><div class="cc-color" style="background:#D4001A"></div><div class="cc-info"><strong>Sevilla FC</strong><span>Spain</span></div></div>
+        <div class="club-card" data-name="real sociedad"><div class="cc-color" style="background:#003DA5"></div><div class="cc-info"><strong>Real Sociedad</strong><span>Spain</span></div></div>
+        <div class="club-card" data-name="villarreal"><div class="cc-color" style="background:#FFE135"></div><div class="cc-info"><strong>Villarreal</strong><span>Spain</span></div></div>
+      </div>
+    </div>
+
+    <!-- SERIE A -->
+    <div class="league-block" data-region="italy europe">
+      <div class="league-header">
+        <div class="lh-left">
+          <div class="league-badge" style="background:#024494"><i class="fas fa-futbol"></i></div>
+          <div><h3>Serie A</h3><span>Italy · 20 Clubs</span></div>
+        </div>
+        <span class="official-badge">OFFICIAL LICENSE</span>
+      </div>
+      <div class="clubs-grid">
+        <div class="club-card" data-name="juventus"><div class="cc-color" style="background:#000000"></div><div class="cc-info"><strong>Juventus</strong><span>Italy</span></div></div>
+        <div class="club-card" data-name="inter milan"><div class="cc-color" style="background:#0068A8"></div><div class="cc-info"><strong>Inter Milan</strong><span>Italy</span></div></div>
+        <div class="club-card" data-name="ac milan"><div class="cc-color" style="background:#FB090B"></div><div class="cc-info"><strong>AC Milan</strong><span>Italy</span></div></div>
+        <div class="club-card" data-name="napoli"><div class="cc-color" style="background:#12A0C3"></div><div class="cc-info"><strong>Napoli</strong><span>Italy</span></div></div>
+        <div class="club-card" data-name="as roma"><div class="cc-color" style="background:#9E2929"></div><div class="cc-info"><strong>AS Roma</strong><span>Italy</span></div></div>
+        <div class="club-card" data-name="lazio"><div class="cc-color" style="background:#87D8F7"></div><div class="cc-info"><strong>SS Lazio</strong><span>Italy</span></div></div>
+      </div>
+    </div>
+
+    <!-- BUNDESLIGA -->
+    <div class="league-block" data-region="germany europe">
+      <div class="league-header">
+        <div class="lh-left">
+          <div class="league-badge" style="background:#D3011E"><i class="fas fa-futbol"></i></div>
+          <div><h3>Bundesliga</h3><span>Germany · 18 Clubs</span></div>
+        </div>
+        <span class="official-badge">OFFICIAL LICENSE</span>
+      </div>
+      <div class="clubs-grid">
+        <div class="club-card" data-name="bayern munich"><div class="cc-color" style="background:#DC052D"></div><div class="cc-info"><strong>Bayern Munich</strong><span>Germany</span></div></div>
+        <div class="club-card" data-name="borussia dortmund"><div class="cc-color" style="background:#FDE100"></div><div class="cc-info"><strong>B. Dortmund</strong><span>Germany</span></div></div>
+        <div class="club-card" data-name="rb leipzig"><div class="cc-color" style="background:#DD0741"></div><div class="cc-info"><strong>RB Leipzig</strong><span>Germany</span></div></div>
+        <div class="club-card" data-name="bayer leverkusen"><div class="cc-color" style="background:#E32221"></div><div class="cc-info"><strong>Bayer Leverkusen</strong><span>Germany</span></div></div>
+      </div>
+    </div>
+
+    <!-- AFRICA (New) -->
+    <div class="league-block" data-region="africa">
+      <div class="league-header">
+        <div class="lh-left">
+          <div class="league-badge" style="background:#2ecc71"><i class="fas fa-star"></i></div>
+          <div><h3>African Leagues <span class="new-badge-inline">NEW</span></h3><span>Africa · 8 Leagues · 80+ Clubs</span></div>
+        </div>
+        <span class="official-badge">OFFICIAL LICENSE</span>
+      </div>
+      <div class="clubs-grid">
+        <div class="club-card" data-name="al ahly"><div class="cc-color" style="background:#CC0000"></div><div class="cc-info"><strong>Al Ahly SC</strong><span>Egypt</span></div></div>
+        <div class="club-card" data-name="wydad"><div class="cc-color" style="background:#D40000"></div><div class="cc-info"><strong>Wydad AC</strong><span>Morocco</span></div></div>
+        <div class="club-card" data-name="mamelodi sundowns"><div class="cc-color" style="background:#FBE122"></div><div class="cc-info"><strong>Mamelodi Sundowns</strong><span>South Africa</span></div></div>
+        <div class="club-card" data-name="tp mazembe"><div class="cc-color" style="background:#000000"></div><div class="cc-info"><strong>TP Mazembe</strong><span>DR Congo</span></div></div>
+        <div class="club-card" data-name="young africans"><div class="cc-color" style="background:#FFD700"></div><div class="cc-info"><strong>Young Africans</strong><span>Tanzania</span></div></div>
+        <div class="club-card" data-name="gor mahia"><div class="cc-color" style="background:#228B22"></div><div class="cc-info"><strong>Gor Mahia</strong><span>Kenya</span></div></div>
+        <div class="club-card" data-name="raja casablanca"><div class="cc-color" style="background:#006400"></div><div class="cc-info"><strong>Raja Casablanca</strong><span>Morocco</span></div></div>
+        <div class="club-card" data-name="kaizer chiefs"><div class="cc-color" style="background:#FFD700"></div><div class="cc-info"><strong>Kaizer Chiefs</strong><span>South Africa</span></div></div>
+      </div>
+    </div>
+
+    <!-- AMERICAS -->
+    <div class="league-block" data-region="americas">
+      <div class="league-header">
+        <div class="lh-left">
+          <div class="league-badge" style="background:#009b3a"><i class="fas fa-futbol"></i></div>
+          <div><h3>Americas Leagues</h3><span>MLS, Brasileirão, Liga MX · 60+ Clubs</span></div>
+        </div>
+        <span class="official-badge">OFFICIAL LICENSE</span>
+      </div>
+      <div class="clubs-grid">
+        <div class="club-card" data-name="inter miami"><div class="cc-color" style="background:#F7B5CD"></div><div class="cc-info"><strong>Inter Miami CF</strong><span>USA</span></div></div>
+        <div class="club-card" data-name="flamengo"><div class="cc-color" style="background:#CC0000"></div><div class="cc-info"><strong>Flamengo</strong><span>Brazil</span></div></div>
+        <div class="club-card" data-name="palmeiras"><div class="cc-color" style="background:#006437"></div><div class="cc-info"><strong>Palmeiras</strong><span>Brazil</span></div></div>
+        <div class="club-card" data-name="club america"><div class="cc-color" style="background:#FFD700"></div><div class="cc-info"><strong>Club América</strong><span>Mexico</span></div></div>
+        <div class="club-card" data-name="river plate"><div class="cc-color" style="background:#DC143C"></div><div class="cc-info"><strong>River Plate</strong><span>Argentina</span></div></div>
+        <div class="club-card" data-name="boca juniors"><div class="cc-color" style="background:#003399"></div><div class="cc-info"><strong>Boca Juniors</strong><span>Argentina</span></div></div>
+      </div>
+    </div>
+
+    <!-- NO RESULTS -->
+    <div id="noTeamResults" style="display:none;text-align:center;padding:60px 20px;color:rgba(255,255,255,0.4)">
+      <i class="fas fa-search fa-3x" style="margin-bottom:16px"></i>
+      <p style="font-size:1.1rem">No clubs found. Try a different search.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-bottom">
+    <div class="container"><p>&copy; 2027 KONAMI Digital Entertainment Co., Ltd. All Rights Reserved.</p></div>
+  </div>
+</footer>
+<div class="toast" id="toast"></div>
+<script src="main.js"></script>
+</body>
+</html>

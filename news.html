@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>News – eFootball™ 2027 | KONAMI</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,700;0,800;0,900;1,800&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-ef">eFootball</span><span class="logo-year">™ 2027</span>
+      <span class="logo-konami">by KONAMI</span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle"/>
+    <label for="nav-toggle" class="hamburger"><i class="fas fa-bars"></i></label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="teams.html">Teams</a></li>
+      <li><a href="modes.html">Game Modes</a></li>
+      <li><a href="news.html" class="active">News</a></li>
+      <li><a href="download.html">Download</a></li>
+    </ul>
+    <a href="download.html" class="btn-nav-cta">Play Free</a>
+  </div>
+</nav>
+
+<div class="page-banner" style="background-image:url('https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=1600&q=80')">
+  <div class="pb-overlay"></div>
+  <div class="pb-content">
+    <div class="section-label light">OFFICIAL CHANNEL</div>
+    <h1>News & <span class="accent">Updates</span></h1>
+    <p>Official eFootball™ 2027 announcements, patch notes, event previews, and developer blogs.</p>
+  </div>
+</div>
+
+<!-- NEWS FILTER -->
+<section style="background:#0d0d1a;padding:24px 0;border-bottom:1px solid rgba(255,255,255,0.08)">
+  <div class="container">
+    <div class="news-filter-row">
+      <button class="nf-btn active" onclick="filterNews('all',this)">All</button>
+      <button class="nf-btn" onclick="filterNews('update',this)">Updates</button>
+      <button class="nf-btn" onclick="filterNews('event',this)">Events</button>
+      <button class="nf-btn" onclick="filterNews('league',this)">Leagues</button>
+      <button class="nf-btn" onclick="filterNews('dev',this)">Dev Blog</button>
+      <button class="nf-btn" onclick="filterNews('esports',this)">eSports</button>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS ARTICLES -->
+<section class="section" style="background:#0a0a0f;padding:60px 0">
+  <div class="container">
+    <div class="news-full-grid" id="newsGrid">
+
+      <article class="nfg-card featured-article" data-cat="update">
+        <div class="nfg-img-wrap"><img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=900&q=80" alt="AI Engine" loading="lazy"/></div>
+        <div class="nfg-body">
+          <div class="nfg-meta"><span class="nfg-tag">ENGINE UPDATE</span><span class="nfg-date">November 20, 2026</span></div>
+          <h2>Adaptive AI Engine v5.0 — The Full Breakdown</h2>
+          <p>Everything you need to know about the most significant engine upgrade in eFootball history. We cover how Neural Ball Physics, the Dynamic Press system, and the Confidence Momentum mechanic all work together to create a living, breathing match experience unlike anything before. KONAMI's development team explains the 3-year journey behind this revolutionary update.</p>
+          <a href="#" class="btn btn-sm-accent" onclick="openArticle(event,'AI Engine v5.0')">Read Full Article →</a>
+        </div>
+      </article>
+
+      <article class="nfg-card" data-cat="update">
+        <div class="nfg-img-wrap"><img src="https://images.unsplash.com/photo-1543326727-cf6c39e8f84c?w=600&q=80" alt="Master League" loading="lazy"/></div>
+        <div class="nfg-body">
+          <div class="nfg-meta"><span class="nfg-tag">GAME MODE</span><span class="nfg-date">November 18, 2026</span></div>
+          <h2>Master League Returns — Full Feature Overview</h2>
+          <p>The beloved career mode is fully rebuilt from scratch with cinematic cutscenes, player storylines, and an all-new transfer engine. Here's everything that's coming in Season 1.</p>
+          <a href="#" class="btn btn-sm-accent" onclick="openArticle(event,'Master League Returns')">Read More →</a>
+        </div>
+      </article>
+
+      <article class="nfg-card" data-cat="league">
+        <div class="nfg-img-wrap"><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600&q=80" alt="African Leagues" loading="lazy"/></div>
+        <div class="nfg-body">
+          <div class="nfg-meta"><span class="nfg-tag new-tag-inline">NEW LEAGUES</span><span class="nfg-date">November 15, 2026</span></div>
+          <h2>African Football Arrives: 8 New Leagues, 80+ Clubs</h2>
+          <p>KONAMI signs landmark deal with CAF bringing AFCON, CAF Champions League, Premier League South Africa, Kenyan Premier League, Egyptian Premier League, and more to eFootball 2027.</p>
+          <a href="#" class="btn btn-sm-accent" onclick="openArticle(event,'African Leagues')">Read More →</a>
+        </div>
+      </article>
+
+      <article class="nfg-card" data-cat="event">
+        <div class="nfg-img-wrap"><img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=600&q=80" alt="Dream Team" loading="lazy"/></div>
+        <div class="nfg-body">
+          <div class="nfg-meta"><span class="nfg-tag" style="background:#9b59b6">EVENT</span><span class="nfg-date">November 10, 2026</span></div>
+          <h2>Season 1 Dream Team — 500 New Icon Cards Revealed</h2>
+          <p>The full list of Season 1 Legend and Iconic Moment cards has been revealed. From 1990s icons to 2027 current stars, here's what to expect in your packs.</p>
+          <a href="#" class="btn btn-sm-accent" onclick="openArticle(event,'Dream Team Season 1')">Read More →</a>
+        </div>
+      </article>
+
+      <article class="nfg-card" data-cat="esports">
+        <div class="nfg-img-wrap"><img src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=600&q=80" alt="eSports" loading="lazy"/></div>
+        <div class="nfg-body">
+          <div class="nfg-meta"><span class="nfg-tag" style="background:#e74c3c">ESPORTS</span><span class="nfg-date">November 8, 2026</span></div>
+          <h2>eFootball World Championship 2027 — $5M Prize Pool Announced</h2>
+          <p>KONAMI confirms the biggest prize pool in eFootball history for the 2027 World Championship. Qualifiers begin January 2027 across all platforms.</p>
+          <a href="#" class="btn btn-sm-accent" onclick="openArticle(event,'World Championship 2027')">Read More →</a>
+        </div>
+      </article>
+
+      <article class="nfg-card" data-cat="dev">
+        <div class="nfg-img-wrap"><img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600&q=80" alt="Dev Blog" loading="lazy"/></div>
+        <div class="nfg-body">
+          <div class="nfg-meta"><span class="nfg-tag" style="background:#16a085">DEV BLOG</span><span class="nfg-date">November 5, 2026</span></div>
+          <h2>Developer Blog #12: Player Face Scanning Technology</h2>
+          <p>How KONAMI scanned 500+ player faces in photorealistic detail — using AI facial reconstruction and 4K texture mapping. A look inside the studio process.</p>
+          <a href="#" class="btn btn-sm-accent" onclick="openArticle(event,'Dev Blog #12')">Read More →</a>
+        </div>
+      </article>
+
+      <article class="nfg-card" data-cat="update">
+        <div class="nfg-img-wrap"><img src="https://images.unsplash.com/photo-1522778526097-ce0a22ceb253?w=600&q=80" alt="Stadiums" loading="lazy"/></div>
+        <div class="nfg-body">
+          <div class="nfg-meta"><span class="nfg-tag">STADIUMS</span><span class="nfg-date">November 1, 2026</span></div>
+          <h2>128 Officially Licensed Stadiums in eFootball 2027</h2>
+          <p>From the Bernabéu to the Allianz Arena, and new additions including the Mohammed Bin Zayed Stadium and FNB Stadium in Johannesburg — full list inside.</p>
+          <a href="#" class="btn btn-sm-accent" onclick="openArticle(event,'128 Stadiums')">Read More →</a>
+        </div>
+      </article>
+
+      <article class="nfg-card" data-cat="event">
+        <div class="nfg-img-wrap"><img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&q=80" alt="Event" loading="lazy"/></div>
+        <div class="nfg-body">
+          <div class="nfg-meta"><span class="nfg-tag" style="background:#9b59b6">LIVE EVENT</span><span class="nfg-date">October 28, 2026</span></div>
+          <h2>Free Weekly Event: Haaland Golden Boot Challenge</h2>
+          <p>Score 5 goals with Haaland in a single match. Earn his Gold Iconic card, 500 eFootball Coins, and an exclusive goal celebration. Available until Nov 30.</p>
+          <a href="#" class="btn btn-sm-accent" onclick="openArticle(event,'Haaland Challenge')">Read More →</a>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- LOAD MORE -->
+    <div class="center-btn" style="margin-top:40px">
+      <button class="btn btn-outline-fire" onclick="loadMoreNews(this)"><i class="fas fa-sync"></i> Load More Articles</button>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-dark">
+  <div class="container newsletter-dark-inner">
+    <div>
+      <h2>Never Miss an <span class="accent">Update</span></h2>
+      <p>Get eFootball news, event alerts, and patch notes straight to your inbox.</p>
+    </div>
+    <form class="nl-form" onsubmit="nlSubmit(event)">
+      <input type="email" placeholder="Enter your email address…" required/>
+      <button type="submit"><i class="fas fa-bell"></i> Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- ARTICLE MODAL -->
+<div class="article-modal" id="articleModal">
+  <div class="article-modal-box">
+    <button onclick="closeArticleModal()" class="trailer-close"><i class="fas fa-times"></i></button>
+    <h2 id="articleTitle"></h2>
+    <div id="articleContent" class="article-content"></div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-bottom">
+    <div class="container"><p>&copy; 2027 KONAMI Digital Entertainment Co., Ltd. All Rights Reserved.</p></div>
+  </div>
+</footer>
+<div class="toast" id="toast"></div>
+<script src="main.js"></script>
+</body>
+</html>
